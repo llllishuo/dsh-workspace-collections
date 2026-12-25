@@ -407,7 +407,8 @@ window.__ModuleLoader__.load({
 
     function loadState() {
       try {
-        const raw = window.localStorage.getItem(STORAGE_KEY);
+        const raw = window.localStorage.getItem(STORAGE_KEY)
+          || window.localStorage.getItem('dsh.workspaceOrganizer.v1');
         if (!raw) return defaultState();
         return normalizeState(JSON.parse(raw));
       } catch {
