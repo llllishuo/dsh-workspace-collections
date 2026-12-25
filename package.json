@@ -4,6 +4,11 @@
   "description": "Organizes the DSH sidebar with collapsible folders for projects, pinned chats, compact density, and chat-path/date views for long project lists.",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llllishuo/dsh-workspace-collections.git"
+  },
+  "homepage": "https://github.com/llllishuo/dsh-workspace-collections#readme",
   "keywords": [
     "dsh",
     "dsh-plugin",

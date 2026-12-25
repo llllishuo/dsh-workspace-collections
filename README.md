@@ -12,6 +12,8 @@ dsh plugin --profile <profile> add dsh-workspace-collections
 
 Or use **Plugins → Discover** and search for **Workspace organizer / 工作区整理** once the entry is in your configured plugin index. To install directly from this checkout, use **Plugins → Add plugin** and select this directory.
 
+Source and issues: https://github.com/llllishuo/dsh-workspace-collections
+
 ## Features
 
 - **Folders for projects** — Create virtual folders and move projects into them from a project's `...` menu. New folders appear first, moving into a folder expands it, and folders, projects, and chats are collapsible; every collapse choice is remembered in the browser.
