@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace organizer",
+    "description": "Replaces the left workspace browser with collapsible folders for projects, pinned chats, compact row density, and chat-path/date views. Chat pin, rename, fork, archive, and unarchive remain available from each chat's menu; project add, rename, delete, and folder moves come from the organizer."
+  }
+}

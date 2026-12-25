@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-collections
+      name: 'dsh-workspace-collections'
